@@ -8,6 +8,12 @@ Desktop app for **Windows and Linux x64**, with a local library, image editor an
 
 [Download the latest version](https://github.com/lmdanavanem/SuniCapture/releases/latest) · [All releases](https://github.com/lmdanavanem/SuniCapture/releases) · [Français](README.fr.md) · [Report an issue](https://github.com/lmdanavanem/SuniCapture/issues)
 
+<p align="center">
+  <a href="https://www.ithub.directory/screen-capture-recording/sunicapture">
+    <img src="assets/badges/ithub-top-ranking-light.png" width="312" alt="SuniCapture — Top Ranking on ITHub">
+  </a>
+</p>
+
 ![SuniCapture home](docs/images/home.png)
 
 ## Download and run
